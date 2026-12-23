@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'">
+<title>LT Fieldbook · 压测采集表</title>
+<link rel="icon" href="data:,"><link rel="stylesheet" href="style.css">
+<script defer src="schema.js"></script><script defer src="core.js"></script><script defer src="app.js"></script></head>
+<body><header><div class="top"><div class="brand"><svg aria-hidden="true" viewBox="0 0 36 32" width="37" height="32"><path d="M1 18H8L12 7L18 26L23 13L27 18H35" fill="none" stroke="#65e0c2" stroke-width="3" stroke-linejoin="round"/></svg>LT Fieldbook</div><span class="sub">压测采集表</span><span id="state" role="status">本机填写</span><button id="backup">导出备份 ↓</button></div></header>
+<div id="warn" role="alert" hidden></div>
+<div class="layout"><aside><div class="asideTop"><span>采集目录</span><span class="mono" id="count"></span></div><nav id="nav" aria-label="采集目录"></nav>
+<section class="privacy"><strong>数据仅保存在此浏览器</strong><p>网页不接收填报数据。换设备或清理站点数据前，请导出 JSON 备份。仅填已授权的脱敏汇总。</p></section></aside>
+<main id="main" tabindex="-1"><noscript>请启用 JavaScript 后使用本地表单。</noscript></main></div>
+<div id="toast" role="status" hidden></div><input hidden type="file" id="pick"><footer>LT FIELDNOTES &nbsp; / &nbsp; 只保留脱敏汇总 · 不填真实账号、地址、密钥或原始请求</footer></body></html>
